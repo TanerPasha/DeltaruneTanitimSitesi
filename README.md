@@ -1,6 +1,6 @@
 # Deltarune Tanıtım Sitesi
 
-Toby Fox tarafından geliştirilen **Deltarune** rol yapma oyununu tanıtan, **HTML5** ve **CSS3** kullanılarak hazırlanmış çok sayfalı web sitesi.
+Toby Fox tarafından geliştirilen **Deltarune** rol yapma oyununu tanıtan, **HTML5** ve **CSS3** kullanılarak hazırlanmış web sitesi.
 
 - **Hazırlayan:** Taner Yektaş
 ---
