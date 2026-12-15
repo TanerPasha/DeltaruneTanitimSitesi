@@ -1,0 +1,6 @@
+# Ödev talimat PDF'i repoya eklenmez
+*.pdf
+
+# İşletim sistemi ve editör geçici dosyaları
+.DS_Store
+Thumbs.db
