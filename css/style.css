@@ -254,13 +254,6 @@ nav a.aktif::before {
     border: 3px solid var(--mor);
 }
 
-.hero-slogan {
-    font-family: var(--baslik-font);
-    font-size: 22px;
-    color: var(--sari);
-    margin-bottom: 24px;
-}
-
 .hero-butonlar {
     display: flex;
     justify-content: center;
