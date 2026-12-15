@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deltarune Tanıtım Sitesi | Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Üst menü (tüm sayfalarda ortaktır) -->
+    <header>
+        <div class="ust-bar">
+            <a href="index.html" class="site-logo">
+                <img src="img/ui/logo.png" alt="Deltarune logosu" class="piksel-gorsel">
+            </a>
+
+            <!-- Mobilde JavaScript olmadan menü açmak için checkbox -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-buton" title="Menüyü aç veya kapat">☰</label>
+
+            <nav aria-label="Ana gezinme menüsü">
+                <ul>
+                    <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+                    <li><a href="bolumler.html">Bölümler</a></li>
+                    <li><a href="karakterler.html">Karakterler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero: Karşılama alanı -->
+        <section class="hero">
+            <img src="img/ui/logo.png" alt="Deltarune resmî logosu" class="hero-logo piksel-gorsel">
+            <h1>Karanlık Dünyalara Açılan Yeni Bir Macera</h1>
+            <p class="hero-slogan">* Seçimlerin önemli... ya da belki de değildir?</p>
+            <img src="img/ui/key-art.png" alt="Kris, Susie ve Ralsei, Dark Fountain önünde" class="hero-gorsel piksel-gorsel">
+            <div class="hero-butonlar">
+                <a href="bolumler.html" class="buton">OYUNU KEŞFET</a>
+                <a href="karakterler.html" class="buton buton-ikincil">KARAKTERLERİ TANI</a>
+            </div>
+        </section>
+
+        <!-- Oyun hakkında genel bilgi -->
+        <section>
+            <h2>Deltarune Nedir?</h2>
+            <div class="diyalog-kutusu">
+                <p>
+                    <span class="diyalog-yildiz">*</span>
+                    <strong>Deltarune</strong>, bağımsız geliştirici <strong>Toby Fox</strong> tarafından
+                    geliştirilen ve bölümler hâlinde yayımlanan bir rol yapma oyunudur (RPG).
+                    <em>Undertale</em>'ın yaratıcısının elinden çıkan oyun, benzer bir mizah anlayışına ve
+                    tanıdık yüzlere sahip olsa da kendine özgü paralel bir evrende geçer.
+                </p>
+                <p>
+                    <span class="diyalog-yildiz">*</span>
+                    Hikâye, sıradan bir okul gününde sınıf dolabının içinde gizemli bir dünyaya düşen
+                    <strong>Kris</strong> ve <strong>Susie</strong>'nin, karanlıkların prensi
+                    <strong>Ralsei</strong> ile tanışmasıyla başlar. Üçlü, dünyaların dengesini korumak için
+                    "Dark Fountain" adı verilen karanlık kaynakları kapatmak zorundadır.
+                </p>
+                <p>
+                    <span class="diyalog-yildiz">*</span>
+                    Oyunun savaş sistemi hem sıra tabanlı RPG kurallarını hem de "bullet-hell" kaçış
+                    mekaniğini birleştirir. Oyuncular düşmanlarla savaşmak yerine <strong>ACT</strong> ve
+                    <strong>SPARE</strong> seçeneklerini kullanarak kimseye zarar vermeden ilerleyebilir.
+                </p>
+            </div>
+        </section>
+
+        <!-- Öne çıkan 3 özellik (Grid kartları) -->
+        <section>
+            <h2>Öne Çıkan Özellikler</h2>
+            <div class="kart-listesi">
+
+                <article class="kart">
+                    <figure>
+                        <img src="img/bolumler/light-world.png" alt="Light World kasabasından bir sahne" class="piksel-gorsel">
+                        <figcaption>Light World: Kasaba ve günlük yaşam</figcaption>
+                    </figure>
+                    <h3>İki Farklı Dünya</h3>
+                    <p>
+                        Oyun, sakin bir kasaba olan <strong>Light World</strong> ile her bölümde bambaşka
+                        temalara bürünen <strong>Dark World</strong> arasında gidip gelir.
+                    </p>
+                    <a href="bolumler.html" class="kart-link">→ Bölümleri incele</a>
+                </article>
+
+                <article class="kart">
+                    <figure>
+                        <img src="img/bolumler/savas-ekrani.png" alt="Deltarune savaş ekranı ve SOUL kutusu" class="piksel-gorsel">
+                        <figcaption>Sıra tabanlı ve kaçış temelli savaş</figcaption>
+                    </figure>
+                    <h3>ACT ve SPARE Sistemi</h3>
+                    <p>
+                        Üç kişilik ekibini yönetirken saldırıların arasından kırmızı kalbinle (SOUL) kaçabilir,
+                        düşmanları ikna ederek barışçıl biçimde yenebilirsin.
+                    </p>
+                    <a href="karakterler.html" class="kart-link">→ Ekibi tanı</a>
+                </article>
+
+                <article class="kart">
+                    <figure>
+                        <img src="img/bolumler/dukkan-sahnesi.png" alt="Dark World dükkan sahnesi" class="piksel-gorsel">
+                        <figcaption>Piksel sanat ve unutulmaz müzikler</figcaption>
+                    </figure>
+                    <h3>Müzik ve Atmosfer</h3>
+                    <p>
+                        Toby Fox'un bestelediği chiptune ve orkestral parçalar, her bölümün ruhunu ve
+                        karakterlerin kişiliğini doğrudan oyuncuya hissettirir.
+                    </p>
+                    <a href="iletisim.html" class="kart-link">→ Favorini paylaş</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Oyun künye tablosu -->
+        <section>
+            <h2>Oyun Künyesi</h2>
+            <div class="tablo-kapsayici">
+                <table>
+                    <caption>Deltarune Temel Bilgiler</caption>
+                    <thead>
+                        <tr>
+                            <th>Özellik</th>
+                            <th>Bilgi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Geliştirici ve Besteci</td>
+                            <td>Toby Fox ve ekibi</td>
+                        </tr>
+                        <tr>
+                            <td>Tür</td>
+                            <td>Rol Yapma Oyunu (RPG), Macera</td>
+                        </tr>
+                        <tr>
+                            <td>İlk Çıkış (Bölüm 1)</td>
+                            <td>31 Ekim 2018</td>
+                        </tr>
+                        <tr>
+                            <td>Yayımlanan Bölümler</td>
+                            <td>Bölüm 1, 2, 3, 4 ve 5 (Toplam 7 bölüm planlanıyor)</td>
+                        </tr>
+                        <tr>
+                            <td>Platformlar</td>
+                            <td>PC (Windows), macOS, Nintendo Switch, Nintendo Switch 2, PS4, PS5</td>
+                        </tr>
+                        <tr>
+                            <td>Resmî Bağlantılar</td>
+                            <td>
+                                <a href="https://deltarune.com/" target="_blank" rel="noopener noreferrer">deltarune.com</a> |
+                                <a href="https://store.steampowered.com/app/1671210/DELTARUNE/" target="_blank" rel="noopener noreferrer">Steam Sayfası</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Alt bilgi (tüm sayfalarda ortaktır) -->
+    <footer>
+        <div class="footer-icerik">
+            <img src="img/ui/soul.png" alt="Kırmızı SOUL kalbi" class="footer-kalp">
+            <p>Deltarune © Toby Fox. Bu site eğitim amaçlı hazırlanmış bir hayran tanıtım sitesidir.</p>
+            <p>Hazırlayan: <strong>Taner Yektaş</strong> — Web Teknolojileri Dönem Ödevi</p>
+            <div class="footer-linkler">
+                <a href="https://deltarune.com/" target="_blank" rel="noopener noreferrer">Resmî Deltarune Sitesi</a>
+                <a href="https://store.steampowered.com/app/1671210/DELTARUNE/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="iletisim.html">İletişim Formu</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
