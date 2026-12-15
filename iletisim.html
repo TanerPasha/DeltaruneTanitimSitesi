@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deltarune Tanıtım Sitesi | İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Üst menü -->
+    <header>
+        <div class="ust-bar">
+            <a href="index.html" class="site-logo">
+                <img src="img/ui/logo.png" alt="Deltarune logosu" class="piksel-gorsel">
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-buton" title="Menüyü aç veya kapat">☰</label>
+
+            <nav aria-label="Ana gezinme menüsü">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="bolumler.html">Bölümler</a></li>
+                    <li><a href="karakterler.html">Karakterler</a></li>
+                    <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="sayfa-baslik">
+            <h1>İletişim ve Hayran Formu</h1>
+            <p>
+                Deltarune hakkındaki görüşlerini, favori karakterini veya siteyle ilgili
+                önerilerini aşağıdaki formdan paylaşabilirsin.
+            </p>
+        </div>
+
+        <div class="iletisim-duzen">
+
+            <!-- Ana form alanı (diyalog kutusu görünümünde) -->
+            <section>
+                <h2>Mesaj ve Görüş Formu</h2>
+                <form action="#" method="post" class="form-kutu">
+
+                    <fieldset>
+                        <legend>Kişisel Bilgiler</legend>
+
+                        <div class="form-grup">
+                            <label for="ad-soyad">Ad Soyad *</label>
+                            <input
+                                type="text"
+                                id="ad-soyad"
+                                name="ad_soyad"
+                                placeholder="Örn: Kris Dreemurr"
+                                required
+                                minlength="3"
+                            >
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="eposta">E-posta Adresi *</label>
+                            <input
+                                type="email"
+                                id="eposta"
+                                name="eposta"
+                                placeholder="ornek@mail.com"
+                                required
+                            >
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Deltarune Hakkında</legend>
+
+                        <div class="form-grup">
+                            <label for="favori-karakter">Favori Karakterin</label>
+                            <select id="favori-karakter" name="favori_karakter">
+                                <option value="">-- Bir karakter seç --</option>
+                                <option value="kris">Kris</option>
+                                <option value="susie">Susie</option>
+                                <option value="ralsei">Ralsei</option>
+                                <option value="noelle">Noelle</option>
+                                <option value="lancer">Lancer</option>
+                                <option value="queen">Queen</option>
+                                <option value="spamton">Spamton</option>
+                                <option value="tenna">Tenna</option>
+                                <option value="gerson">Gerson</option>
+                                <option value="diger">Diğer</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grup">
+                            <label>En Sevdiğin Bölüm</label>
+                            <div class="secenek-grubu">
+                                <label for="b1">
+                                    <input type="radio" id="b1" name="favori_bolum" value="bolum-1" checked>
+                                    Bölüm 1
+                                </label>
+                                <label for="b2">
+                                    <input type="radio" id="b2" name="favori_bolum" value="bolum-2">
+                                    Bölüm 2
+                                </label>
+                                <label for="b3">
+                                    <input type="radio" id="b3" name="favori_bolum" value="bolum-3">
+                                    Bölüm 3
+                                </label>
+                                <label for="b4">
+                                    <input type="radio" id="b4" name="favori_bolum" value="bolum-4">
+                                    Bölüm 4
+                                </label>
+                                <label for="b5">
+                                    <input type="radio" id="b5" name="favori_bolum" value="bolum-5">
+                                    Bölüm 5
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="puan">Oyuna Puanın (1 - 10 arası)</label>
+                            <input
+                                type="number"
+                                id="puan"
+                                name="puan"
+                                min="1"
+                                max="10"
+                                value="10"
+                            >
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="mesaj">Mesajın veya Teorin *</label>
+                            <textarea
+                                id="mesaj"
+                                name="mesaj"
+                                rows="5"
+                                placeholder="En sevdiğin sahneyi, müziği veya site hakkındaki düşünceni yaz..."
+                                required
+                                minlength="10"
+                            ></textarea>
+                        </div>
+                    </fieldset>
+
+                    <label for="bulten" class="onay-kutu">
+                        <input type="checkbox" id="bulten" name="bulten" value="evet">
+                        Yeni bölüm haberleri için e-posta bültenine katılmak istiyorum.
+                    </label>
+
+                    <div class="form-butonlar">
+                        <button type="submit" class="buton">GÖNDER</button>
+                        <button type="reset" class="buton buton-ikincil">TEMİZLE</button>
+                    </div>
+
+                    <p class="bilgi-notu">
+                        * Not: Bu site yalnızca HTML5 ve CSS3 ile yapıldığı için form verileri bir
+                        sunucuya gönderilmez; doğrulama tarayıcı tarafından yapılır.
+                    </p>
+
+                </form>
+            </section>
+
+            <!-- Yan bilgi kutusu -->
+            <aside class="yan-kutu">
+                <h2>Neden Yazmalısın?</h2>
+                <p>
+                    Deltarune topluluğu; müzikleri, gizli detayları ve teorileri konuşmayı çok sever.
+                    Aşağıdaki konularda düşüncelerini paylaşabilirsin:
+                </p>
+                <ul>
+                    <li>En sevdiğin Dark World ve müzik parçası</li>
+                    <li>Gelecek bölümler (Bölüm 6 ve 7) için tahminlerin</li>
+                    <li>Site tasarımı hakkında önerilerin</li>
+                </ul>
+
+                <h3>Resmî Bağlantılar</h3>
+                <ul>
+                    <li>
+                        <a href="https://deltarune.com/" target="_blank" rel="noopener noreferrer">
+                            deltarune.com (Resmî Site)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://store.steampowered.com/app/1671210/DELTARUNE/" target="_blank" rel="noopener noreferrer">
+                            Deltarune Steam Sayfası
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://deltarune.wiki/" target="_blank" rel="noopener noreferrer">
+                            Deltarune Wiki
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Alt bilgi -->
+    <footer>
+        <div class="footer-icerik">
+            <img src="img/ui/soul.png" alt="Kırmızı SOUL kalbi" class="footer-kalp">
+            <p>Deltarune © Toby Fox. Bu site eğitim amaçlı hazırlanmış bir hayran tanıtım sitesidir.</p>
+            <p>Hazırlayan: <strong>Taner Yektaş</strong> — Web Teknolojileri Dönem Ödevi</p>
+            <div class="footer-linkler">
+                <a href="https://deltarune.com/" target="_blank" rel="noopener noreferrer">Resmî Deltarune Sitesi</a>
+                <a href="https://store.steampowered.com/app/1671210/DELTARUNE/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="iletisim.html">İletişim Formu</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
