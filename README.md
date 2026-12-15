@@ -28,8 +28,8 @@ DeltaruneTanitimSitesi/
 ├── css/
 │   └── style.css          # Tüm sayfalar için ortak CSS stilleri
 ├── fonts/                 # yerel fontlar
-│   ├── PixelifySans.ttf
-│   ├── PixelifySans-OFL.txt
+│   ├── Jersey25-Regular.ttf
+│   ├── Jersey25-OFL.txt
 │   ├── IBMPlexMono-Regular.ttf
 │   ├── IBMPlexMono-Bold.ttf
 │   └── IBMPlexMono-OFL.txt
@@ -47,7 +47,7 @@ DeltaruneTanitimSitesi/
 - **Oyun Görselleri:** Logo, ana görsel ve tanıtım ekran görüntüleri [deltarune.com](https://deltarune.com/) resmî sitesinden; karakter sprite'ları, SOUL ikonu ve Bölüm 4 ekran görüntüsü [Deltarune Wiki](https://deltarune.wiki/) üzerinden alınmıştır.
   - *Telif Hakkı:* Deltarune ve ilgili tüm görseller, karakterler ve isimler **Toby Fox**'a aittir. Bu proje yalnızca eğitim amaçlı hazırlanmıştır.
 - **Yazı Fontları:**
-  - **Pixelify Sans** 
+  - **Jersey 25** 
   - **IBM Plex Mono**
 
 ---
