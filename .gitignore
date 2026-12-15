@@ -1,6 +1,6 @@
-# Ödev talimat PDF'i repoya eklenmez
+# Ödev PDF'i için
 *.pdf
 
-# İşletim sistemi ve editör geçici dosyaları
+# geçici dosyalar
 .DS_Store
 Thumbs.db
