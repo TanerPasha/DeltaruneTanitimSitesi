@@ -1,2 +1,2 @@
-# Deltarune-Tan-t-m-Sitesi
-Deltarune tanıtan bir site
+# DeltaruneTanitimSitesi
+Deltarune tanitan bir site
