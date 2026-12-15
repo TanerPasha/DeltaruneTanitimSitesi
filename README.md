@@ -27,7 +27,7 @@ DeltaruneTanitimSitesi/
 ├── iletisim.html
 ├── css/
 │   └── style.css          # Tüm sayfalar için ortak CSS stilleri
-├── fonts/                 # yerel fontlar
+├── fonts/                 # fontlar
 │   ├── Jersey25-Regular.ttf
 │   ├── Jersey25-OFL.txt
 │   ├── IBMPlexMono-Regular.ttf
