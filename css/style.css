@@ -445,13 +445,6 @@ nav a.aktif::before {
     width: 100%;
 }
 
-.bolum-icerik figcaption {
-    font-size: 13px;
-    color: var(--acik-gri);
-    margin-top: 8px;
-    text-align: center;
-}
-
 .bolum-liste {
     margin: 10px 0 16px 20px;
 }
