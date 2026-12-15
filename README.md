@@ -11,9 +11,9 @@ Toby Fox tarafından geliştirilen **Deltarune** rol yapma oyununu tanıtan, **H
 ## Sayfalar
 
 1. **`index.html` (Ana Sayfa):** oyunun genel tanıtımı, öne çıkan 3 özelliği ve oyun künye tablosu.
-2. **`bolumler.html` (Hikâye ve Bölümler):** Light World / Dark World açıklaması, yayımlanmış bölümlerin (Bölüm 1–5) özetleri, açılıp kapanan spoiler kutuları (`<details>`) ve çıkış tarihleri tablosu.
+2. **`bolumler.html` (Hikâye ve Bölümler):** Light World / Dark World açıklamaları, yayımlanmış bölümlerin (Bölüm 1–5) özetleri, açılıp kapanan spoiler kutuları ve çıkış tarihleri tablosu.
 3. **`karakterler.html` (Karakterler):** Ana Kadro, Dark World Karakterleri ve Light World Karakterleri olmak üzere 13 karakterin piksel sprite'ları ve tanıtım kartları.
-4. **`iletisim.html` (İletişim):** hayran ve iletişim formu ile resmî bağlantıların yer aldığı yan bilgi kutusu.
+4. **`iletisim.html` (İletişim):** iletişim formu ile resmî bağlantıların yer aldığı yan bilgi kutusu.
 
 ---
 
