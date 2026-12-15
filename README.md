@@ -3,9 +3,6 @@
 Toby Fox tarafından geliştirilen **Deltarune** rol yapma oyununu tanıtan, **HTML5** ve **CSS3** kullanılarak hazırlanmış çok sayfalı web sitesi.
 
 - **Hazırlayan:** Taner Yektaş
-- **Ders / Ödev:** Web Teknolojileri Dönem Ödevi
-- **Kullanılan Teknolojiler:** HTML5, CSS3
-
 ---
 
 ## Sayfalar
